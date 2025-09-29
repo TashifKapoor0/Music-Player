@@ -1,0 +1,5 @@
+streamlit
+pygame
+mutagen
+colorama
+python-dotenv
